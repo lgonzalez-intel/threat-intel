@@ -41,12 +41,12 @@ Material técnico que acompaña al artículo de Leaders Radar "Equation Group: e
 
 ## Reglas Sigma de partida (sin probar)
 
-### Conexiones SMB entre puestos de trabajo (T1210)
+### Conexiones SMB hacia equipos que no son servidores (T1210)
 
 Ajusta el rango a tu red. Úsala primero como búsqueda para ver cuánto ruido genera.
 
 ```yaml
-title: Conexión al puerto 445 entre puestos de trabajo
+title: Conexión al puerto 445 hacia equipos que no son servidores
 status: experimental
 logsource:
   category: network_connection
